@@ -1,38 +1,42 @@
 # Marca · THE MOON
 
-> Borrador. Los huecos `[ ]` los rellenamos juntos.
+> Actualizado con lo que hay en el Drive (BANCO DE IMÁGENES THE MOON). Los huecos `[ ]` siguen pendientes.
 
 ## Lo básico
-- **Nombre:** The Moon
-- **Tipo:** Pub
+- **Nombre:** The Moon · **Instagram:** @pubthemoon_
 - **Dirección:** C/ San Jaime, 50 · Vilamarxant (València)
+- **Historia:** nuevo dueño (Edu) y gran reapertura en junio de 2026.
 - **Horario:** [ ]
-- **Redes:** Instagram [@ ] · Facebook [ ] · TikTok [ ]
-- **Dueño / cara visible:** Edu
+- **Espacios:** barra dentro + terraza (con vistas a la montaña).
 
 ## A quién le hablamos
-- Edad y perfil del cliente habitual: [ ]
-- ¿Gente del pueblo, de pueblos de alrededor, de València? [ ]
-- ¿Qué buscan cuando vienen? (copas tranquilas, fiesta, fútbol, música en directo…) [ ]
+- **Tarde:** gente del pueblo que viene a ver el fútbol, jugar a los dardos o estar en la terraza.
+- **Noche (viernes/sábado):** público de fiesta: remember, reggaeton viejo, tech house.
 
-## Qué nos hace diferentes
-- [ ]
-- [ ]
-- [ ]
+## Tono: minimalista y cercano
+- Frases cortas. Una idea por pieza. Mucho aire en el diseño.
+- Hablamos como el de la barra: de tú, sin forzar.
+- Sin pasarnos con emojis ni con exclamaciones: 1-2 como mucho.
+- El dato importante siempre visible: **QUÉ · CUÁNDO · HORA**.
+- Ejemplos de estilo: "Hoy hay fútbol. Y terraza." · "Abrimos a las 19h. Tú pon el plan."
 
-## Cómo hablamos (voz)
-- Tono: [cercano / gamberro / elegante / de colegas…]
-- ¿Valenciano, castellano o mezcla? [ ]
-- Palabras y expresiones que usamos: [ ]
-- Lo que NUNCA diríamos: [ ]
+## Identidad visual (lo que ya funciona)
+- **Luna llena y noche** como imagen de fondo recurrente.
+- **"The Moon Times":** formato de periódico ("Edición especial", "N° 01"). Es lo más propio de la marca y conviene mantenerlo.
+- **Naranja** como color de acento (remember, siluetas).
+- Carteles de fútbol con el partido y la promo (cubos, dobles).
+- Historias en formato chat ("Nos habéis pedido…"), encuestas y cuentas atrás.
 
-## Estilo visual
-- Colores: [ ]
-- Tipo de foto/vídeo que nos gusta: [ ]
-- Cuentas que nos inspiran: [ ]
+## Formatos fijos
+| Formato | Ejemplos en Drive |
+|---|---|
+| Fútbol / deporte | Mundial, Valencia Basket |
+| Promos de barra | Dobles a 2 €, cubo de quintos, sorteo de botella |
+| Noches temáticas | Remember 90s, Techno Palace, viernes dos ambientes |
+| Juegos | Torneo de truc, dardos |
+| Avisos del Moon Times | Código de vestimenta, entrada por otra puerta, save the date |
+| Detrás de la barra | Equipo, nuevo dueño |
 
-## Formatos fijos (ideas a confirmar)
-- Eventos y cuentas atrás
-- Detrás de la barra (preparación, equipo, Edu)
-- Copas/cócteles de la casa
-- Ambiente del finde (reels de noche)
+## Reglas
+- Si salen clientes reconocibles, la foto va a la carpeta **"2 USAR CON PERMISO"**.
+- Nada de fotos torcidas ni movidas en el feed (las historias aguantan más).
