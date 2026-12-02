@@ -20,7 +20,27 @@
 - El dato importante siempre visible: **QUÉ · CUÁNDO · HORA**.
 - Ejemplos de estilo: "Hoy hay fútbol. Y terraza." · "Abrimos a las 19h. Tú pon el plan."
 
-## Identidad visual (lo que ya funciona)
+## Identidad visual (revisada viendo las imágenes del Drive)
+
+**Logo:** luna creciente fina en forma de arco + "THE MOON" (sans serif fina, espaciada) + "VILAMARXANT" pequeño debajo.
+
+**Estilo 1 · Historia de apertura** (`ARCHIVO_historia-domingo-apertura-18h`, `…previa-viernes-apertura-19h`)
+- Foto REAL del interior (barra, gente de espaldas) oscurecida al ~80 %.
+- Texto blanco, sans serif condensada y muy gruesa (tipo Bebas Neue / Anton), enorme, centrada arriba.
+- Estructura: "HOY," pequeño → "DÍA + NÚMERO" gigante → "APERTURA A LAS XX:00 H".
+- Logo blanco abajo, centrado.
+
+**Estilo 2 · The Moon Times** (`PLANTILLA_moon-times-…`)
+- Papel crema, solo tinta negra. Cabecera gótica "The Moon Times" entre dos lunas creciente.
+- Mezcla: serif clásica para el titular + sans condensada para los datos. Líneas finas separadoras.
+
+**Estilo 3 · Cartel de promo** (`PLANTILLA_cartel-promo-cubo-de-quintos`)
+- Fondo pergamino beige. Texto granate (#6B1E1E aprox.) en sans condensada. Estrellas y líneas doradas.
+- Cubo metálico con el logo grabado. Precios con puntos guía: "5 QUINTOS ……… 6€" / "10 QUINTOS ……… 11€".
+
+> ⚠️ Fútbol: no poner "partido", equipos ni pantallas (no hay licencia). Antes se usó "DURANTE EL PARTIDO": ya no.
+
+## Recursos visuales anteriores
 - **Luna llena y noche** como imagen de fondo recurrente.
 - **"The Moon Times":** formato de periódico ("Edición especial", "N° 01"). Es lo más propio de la marca y conviene mantenerlo.
 - **Naranja** como color de acento (remember, siluetas).
